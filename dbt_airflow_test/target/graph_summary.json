@@ -1,0 +1,1 @@
+{"_invocation_id": "a269e142-3077-44e1-a74f-296174f33ee1", "linked": {"0": {"name": "model.dbt_airflow_test.customer_seed_view_test", "type": "model"}, "1": {"name": "model.dbt_airflow_test.customer_seed_view", "type": "model", "succ": [0]}, "2": {"name": "seed.dbt_airflow_test.customer_seed", "type": "seed", "succ": [1]}}}

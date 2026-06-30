@@ -1,0 +1,51 @@
+{
+    "path_count": 158,
+    "parsed_path_count": 158,
+    "static_analysis_path_count": 2,
+    "static_analysis_parsed_path_count": 2,
+    "is_partial_parse_enabled": true,
+    "is_static_analysis_enabled": true,
+    "read_files_elapsed": 0.025640249950811267,
+    "load_macros_elapsed": 0.5313966249814257,
+    "parse_project_elapsed": 0.294147124979645,
+    "patch_sources_elapsed": 5.875015631318092e-06,
+    "process_manifest_elapsed": 0.021847125026397407,
+    "load_all_elapsed": 0.9796334999846295,
+    "projects": [
+        {
+            "project_name": "dbt_airflow_test",
+            "elapsed": 0.28726179199293256,
+            "parsers": [
+                {
+                    "parser": "model",
+                    "elapsed": 0.12312979099806398,
+                    "parsed_path_count": 2
+                },
+                {
+                    "parser": "seed",
+                    "elapsed": 0.07569820899516344,
+                    "parsed_path_count": 1
+                }
+            ],
+            "parsed_path_count": 3
+        },
+        {
+            "project_name": "dbt_snowflake",
+            "elapsed": 0.0038853330770507455,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt",
+            "elapsed": 0.0029458749340847135,
+            "parsers": [
+                {
+                    "parser": "doc",
+                    "elapsed": 0.00017208303324878216,
+                    "parsed_path_count": 1
+                }
+            ],
+            "parsed_path_count": 1
+        }
+    ]
+}

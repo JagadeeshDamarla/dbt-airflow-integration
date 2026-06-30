@@ -1,0 +1,14 @@
+
+    
+    
+    
+    create table dbt_test_and_trail.raw.customer_seed (customer_id integer,first_name text,last_name text,city text,state text,signup_date date,account_tier text,lifetime_value float8)
+  ;
+    -- dbt seed --
+    
+            insert into dbt_test_and_trail.raw.customer_seed (customer_id, first_name, last_name, city, state, signup_date, account_tier, lifetime_value) values
+            (%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s)
+        
+
+;
+  
